@@ -30,7 +30,7 @@ Copy code
 ## ⚙️ Hướng dẫn cài đặt
 1. **Clone project**
    ```bash
-   git clone https://github.com/danghongchi/Products-Ecommerce-Website.git
+   https://github.com/ChungTranVan/Products-Ecommerce-Website
 Backend (server)
 
 bash
